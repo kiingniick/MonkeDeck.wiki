@@ -1,6 +1,6 @@
 # MonkeDeck Install Guide! (LINUX ONLY.)
 
-## Requirements:
+## Requirements
 
 - A Steam Deck
 - Gorilla Tag
