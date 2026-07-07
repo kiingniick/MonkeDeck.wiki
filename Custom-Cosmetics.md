@@ -1,1 +1,0 @@
-To install custom cosmetics, the file is similar to that of a GorillaShirt file, so drop it in the hats, shirts, or bottoms folders with their corresponding names, and the cosmetic changer will organize it for you in game. These cosmetics can be found within the discord, which can be found on the home page readme file.
